@@ -1,3 +1,5 @@
+## AI Metatag
+
 Draft titles, descriptions, and social sharing metadata from a page’s content. Review suggestions on the edit form or let the module fill empty tags when editors save.
 
 ## Requirements
